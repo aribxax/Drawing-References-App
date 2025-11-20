@@ -1,0 +1,7 @@
+{
+  "name": "art references app",
+  "description": "A modern, mobile-first drawing inspiration app powered by Gemini. Generate creative prompts and AI reference images, track your progress, and build your portfolio of drawn objects.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
